@@ -1,5 +1,5 @@
 # Hey, I'm Jun Nur 👋
-**<p style="text-align:center;">A Computer Engineering Student at McMaster University! Current: Engineering Intern @ Freedom Mobile</p>**
+**<p style="text-align:center;">A Computer Engineering Student at McMaster University! Incoming @ Tenstorrent :)
 
 ## About Me
 - 🔭 I'm incredibly interested in Digital Logic, FPGAs, PCB Design, and Embedded Systems.
